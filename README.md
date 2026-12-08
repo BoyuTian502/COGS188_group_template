@@ -1,7 +1,5 @@
 # Risk-Aware Robot Navigation — COGS 188 Final Project
 
-This package contains an **independent, executed implementation based on the uploaded proposal**. It is not a copy of the team's existing project. Review the code, results, academic collaboration rules, and implementation choices before submitting. At report creation the original GitHub main branch had no implementation or results; no files have been pushed there by this workflow.
-
 ## Contents
 - `FinalProject_RiskAwareNavigation.ipynb`: editable final-report notebook; figures are embedded.
 - `FinalProject_RiskAwareNavigation.pdf`: report for team review and eventual submission.
