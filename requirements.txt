@@ -1,0 +1,7 @@
+numpy
+numba
+pandas
+matplotlib
+nbformat
+mistune>=3
+weasyprint
